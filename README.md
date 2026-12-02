@@ -13,7 +13,9 @@ Android projects, assignments, and challenges completed during the Mobile Develo
 | Navigation | ✅ Completed |
 | Manifest Permissions | ✅ Completed |
 | Image Location Map | ✅ Completed |
-| View Model | ⬜ Not Started |
+| View Model | ✅ Completed |
+| Room Database | ⏳ Upcoming |
+| Internet & Networking | ⏳ Upcoming |
 
 ---
 
@@ -22,11 +24,12 @@ Android projects, assignments, and challenges completed during the Mobile Develo
 ```text
 Mobile-Development
 │
-├── First-App
-├── Activity-Lifecycle
-├── Navigation
-├── Manifest-Permissions
-└── Image-Location-Map
+├── First-App             # Basic UI & Jetpack Compose fundamentals
+├── WaterTracker          # Activity Lifecycle & State management
+├── StudyPlanner          # Jetpack Compose Navigation & Arguments
+├── PermissionDemo        # Runtime & Manifest Permissions
+├── ImageLocationDemo     # Media, Location Services & Maps integration
+└── CounterHistoryApp     # MVVM Architecture & ViewModel state handling
 ```
 
 ---
@@ -35,6 +38,7 @@ Mobile-Development
 
 - Kotlin
 - Jetpack Compose
+- ViewModel / State Management
 - Android Studio
 - Git
 - GitHub
